@@ -1,0 +1,1065 @@
+{
+  "content": {
+    "Nodes": {
+      "Node": [
+        {
+          "@ToolID": "13",
+          "ChildNodes": {
+            "Node": [
+              {
+                "@ToolID": "5",
+                "Properties": {
+                  "MetaInfo": [
+                    {
+                      "RecordInfo": {
+                        "Field": []
+                      },
+                      "@connection": "True"
+                    },
+                    {
+                      "RecordInfo": {
+                        "Field": []
+                      },
+                      "@connection": "False"
+                    }
+                  ],
+                  "Annotation": {
+                    "Left": {
+                      "@value": "False"
+                    },
+                    "Name": "",
+                    "@DisplayMode": "0",
+                    "AnnotationText": "Remove Blank Values",
+                    "DefaultAnnotationText": "[VALUE] != \"\""
+                  },
+                  "Configuration": {
+                    "Mode": "Custom",
+                    "Simple": {
+                      "Field": "VALUE",
+                      "Operands": {
+                        "Operand": ""
+                      },
+                      "Operator": "=",
+                      "FieldType": "V_WString"
+                    },
+                    "Expression": "[VALUE] != \"\""
+                  }
+                },
+                "GuiSettings": {
+                  "@Plugin": "AlteryxBasePluginsGui.Filter.Filter",
+                  "Position": {
+                    "@x": "370",
+                    "@y": "110"
+                  }
+                },
+                "EngineSettings": {
+                  "@EngineDll": "AlteryxBasePluginsEngine.dll",
+                  "@EngineDllEntryPoint": "AlteryxFilter"
+                }
+              },
+              {
+                "@ToolID": "2",
+                "Properties": {
+                  "MetaInfo": {
+                    "RecordInfo": {
+                      "Field": []
+                    },
+                    "@connection": "Output"
+                  },
+                  "Annotation": {
+                    "Left": {
+                      "@value": "False"
+                    },
+                    "Name": "",
+                    "@DisplayMode": "0",
+                    "AnnotationText": "",
+                    "DefaultAnnotationText": ""
+                  },
+                  "Configuration": {
+                    "CommaDecimal": {
+                      "@value": "False"
+                    },
+                    "OrderChanged": {
+                      "@value": "False"
+                    },
+                    "SelectFields": {
+                      "SelectField": [
+                        {
+                          "@field": "DGUID",
+                          "@selected": "False"
+                        },
+                        {
+                          "@field": "North American Industry Classification System (NAICS)",
+                          "@rename": "NAICS",
+                          "@selected": "True"
+                        },
+                        {
+                          "@field": "UOM",
+                          "@selected": "False"
+                        },
+                        {
+                          "@field": "UOM_ID",
+                          "@selected": "False"
+                        },
+                        {
+                          "@field": "SCALAR_FACTOR",
+                          "@selected": "False"
+                        },
+                        {
+                          "@field": "SCALAR_ID",
+                          "@selected": "False"
+                        },
+                        {
+                          "@field": "VECTOR",
+                          "@selected": "False"
+                        },
+                        {
+                          "@field": "COORDINATE",
+                          "@selected": "False"
+                        },
+                        {
+                          "@field": "STATUS",
+                          "@selected": "False"
+                        },
+                        {
+                          "@field": "SYMBOL",
+                          "@selected": "False"
+                        },
+                        {
+                          "@field": "TERMINATED",
+                          "@selected": "False"
+                        },
+                        {
+                          "@field": "DECIMALS",
+                          "@selected": "False"
+                        },
+                        {
+                          "@field": "*Unknown",
+                          "@selected": "True"
+                        }
+                      ]
+                    }
+                  }
+                },
+                "GuiSettings": {
+                  "@Plugin": "AlteryxBasePluginsGui.AlteryxSelect.AlteryxSelect",
+                  "Position": {
+                    "@x": "270",
+                    "@y": "110"
+                  }
+                },
+                "EngineSettings": {
+                  "@EngineDll": "AlteryxBasePluginsEngine.dll",
+                  "@EngineDllEntryPoint": "AlteryxSelect"
+                }
+              },
+              {
+                "@ToolID": "1",
+                "Properties": {
+                  "MetaInfo": {
+                    "RecordInfo": {
+                      "Field": [
+                        {
+                          "@name": "REF_DATE",
+                          "@type": "V_WString",
+                          "@trifactaType": "String"
+                        },
+                        {
+                          "@name": "GEO",
+                          "@type": "V_WString",
+                          "@trifactaType": "String"
+                        },
+                        {
+                          "@name": "DGUID",
+                          "@type": "V_WString",
+                          "@trifactaType": "String"
+                        },
+                        {
+                          "@name": "North American Industry Classification System (NAICS)",
+                          "@type": "V_WString",
+                          "@trifactaType": "String"
+                        },
+                        {
+                          "@name": "Adjustments",
+                          "@type": "V_WString",
+                          "@trifactaType": "String"
+                        },
+                        {
+                          "@name": "UOM",
+                          "@type": "V_WString",
+                          "@trifactaType": "String"
+                        },
+                        {
+                          "@name": "UOM_ID",
+                          "@type": "V_WString",
+                          "@trifactaType": "String"
+                        },
+                        {
+                          "@name": "SCALAR_FACTOR",
+                          "@type": "V_WString",
+                          "@trifactaType": "String"
+                        },
+                        {
+                          "@name": "SCALAR_ID",
+                          "@type": "V_WString",
+                          "@trifactaType": "String"
+                        },
+                        {
+                          "@name": "VECTOR",
+                          "@type": "V_WString",
+                          "@trifactaType": "String"
+                        },
+                        {
+                          "@name": "COORDINATE",
+                          "@type": "V_WString",
+                          "@trifactaType": "String"
+                        },
+                        {
+                          "@name": "VALUE",
+                          "@type": "V_WString",
+                          "@trifactaType": "String"
+                        },
+                        {
+                          "@name": "STATUS",
+                          "@type": "V_WString",
+                          "@trifactaType": "String"
+                        },
+                        {
+                          "@name": "SYMBOL",
+                          "@type": "V_WString",
+                          "@trifactaType": "String"
+                        },
+                        {
+                          "@name": "TERMINATED",
+                          "@type": "V_WString",
+                          "@trifactaType": "String"
+                        },
+                        {
+                          "@name": "DECIMALS",
+                          "@type": "V_WString",
+                          "@trifactaType": "String"
+                        }
+                      ]
+                    },
+                    "@connection": "Output"
+                  },
+                  "Annotation": {
+                    "Left": {
+                      "@value": "False"
+                    },
+                    "Name": "",
+                    "@DisplayMode": "0",
+                    "AnnotationText": "",
+                    "DefaultAnnotationText": "20100008.csv"
+                  },
+                  "Configuration": {
+                    "__page": "LIST_CONNECTIONS",
+                    "DatasetId": "611506",
+                    "VendorName": "",
+                    "HasInferred": false,
+                    "__tableName": "",
+                    "ConnectionId": "",
+                    "__sampleInfo": {
+                      "createdAt": "Feb 19, 2026 11:47 PM"
+                    },
+                    "__schemaName": "",
+                    "SampleFileUri": "tfs://td-alteryx-trial-2rc3/149120/uploads/5bad774a-5a5e-4552-9a1a-d38fae4dd3e5/20100008.csv",
+                    "ConnectionName": "",
+                    "__previousPage": "LIST_CONNECTIONS"
+                  }
+                },
+                "GuiSettings": {
+                  "@Plugin": "AlteryxBasePluginsGui.UniversalInput.UniversalInput",
+                  "Position": {
+                    "@x": "170",
+                    "@y": "110"
+                  }
+                },
+                "EngineSettings": {
+                  "@EngineDll": "UniversalInputTool.dll",
+                  "@EngineDllEntryPoint": "UniversalInputTool"
+                }
+              }
+            ]
+          },
+          "Properties": {
+            "Annotation": {
+              "Left": {
+                "@value": "False"
+              },
+              "Name": "",
+              "@DisplayMode": "0",
+              "AnnotationText": "",
+              "DefaultAnnotationText": ""
+            },
+            "Configuration": {
+              "Style": {
+                "@Margin": "25",
+                "@UseTheme": "True",
+                "@FillColor": "rgba(255,255,255,.9)",
+                "@TextColor": "#314c4a",
+                "@BorderColor": "#DCE3F0",
+                "@Transparency": "25"
+              },
+              "Folded": {
+                "@value": "False"
+              },
+              "Caption": "1. Ingest & Clean",
+              "Disabled": {
+                "@value": "False"
+              }
+            }
+          },
+          "GuiSettings": {
+            "@Plugin": "AlteryxGuiToolkit.ToolContainer.ToolContainer",
+            "Position": {
+              "@x": "107.2908610006768",
+              "@y": "7.768013502368902",
+              "@width": "50",
+              "@height": "145"
+            }
+          }
+        },
+        {
+          "@ToolID": "14",
+          "ChildNodes": {
+            "Node": [
+              {
+                "@ToolID": "7",
+                "Properties": {
+                  "MetaInfo": [
+                    {
+                      "RecordInfo": {
+                        "Field": []
+                      },
+                      "@connection": "True"
+                    },
+                    {
+                      "RecordInfo": {
+                        "Field": []
+                      },
+                      "@connection": "False"
+                    }
+                  ],
+                  "Annotation": {
+                    "Left": {
+                      "@value": "False"
+                    },
+                    "Name": "",
+                    "@DisplayMode": "0",
+                    "AnnotationText": "Filter to Retail Trade (NAICS 44-45)",
+                    "DefaultAnnotationText": "Contains([NAICS], \"44-45\")"
+                  },
+                  "Configuration": {
+                    "Mode": "Custom",
+                    "Simple": {
+                      "Field": "NAICS",
+                      "Operands": {
+                        "Operand": ""
+                      },
+                      "Operator": "=",
+                      "FieldType": "V_WString"
+                    },
+                    "Expression": "Contains([NAICS], \"44-45\")"
+                  }
+                },
+                "GuiSettings": {
+                  "@Plugin": "AlteryxBasePluginsGui.Filter.Filter",
+                  "Position": {
+                    "@x": "620",
+                    "@y": "83"
+                  }
+                },
+                "EngineSettings": {
+                  "@EngineDll": "AlteryxBasePluginsEngine.dll",
+                  "@EngineDllEntryPoint": "AlteryxFilter"
+                }
+              },
+              {
+                "@ToolID": "6",
+                "Properties": {
+                  "MetaInfo": [
+                    {
+                      "RecordInfo": {
+                        "Field": []
+                      },
+                      "@connection": "True"
+                    },
+                    {
+                      "RecordInfo": {
+                        "Field": []
+                      },
+                      "@connection": "False"
+                    }
+                  ],
+                  "Annotation": {
+                    "Left": {
+                      "@value": "False"
+                    },
+                    "Name": "",
+                    "@DisplayMode": "0",
+                    "AnnotationText": "Keep Key Provinces: ON, QC, BC, AB",
+                    "DefaultAnnotationText": "[GEO] = \"Ontario\" OR [GEO] = \"Quebec\" OR [GEO] = \"British Columbia\" OR [GEO] = \"..."
+                  },
+                  "Configuration": {
+                    "Mode": "Custom",
+                    "Simple": {
+                      "Field": "GEO",
+                      "Operands": {
+                        "Operand": ""
+                      },
+                      "Operator": "=",
+                      "FieldType": "V_WString"
+                    },
+                    "Expression": "[GEO] = \"Ontario\" OR [GEO] = \"Quebec\" OR [GEO] = \"British Columbia\" OR [GEO] = \"Alberta\""
+                  }
+                },
+                "GuiSettings": {
+                  "@Plugin": "AlteryxBasePluginsGui.Filter.Filter",
+                  "Position": {
+                    "@x": "520",
+                    "@y": "93"
+                  }
+                },
+                "EngineSettings": {
+                  "@EngineDll": "AlteryxBasePluginsEngine.dll",
+                  "@EngineDllEntryPoint": "AlteryxFilter"
+                }
+              }
+            ]
+          },
+          "Properties": {
+            "Annotation": {
+              "Left": {
+                "@value": "False"
+              },
+              "Name": "",
+              "@DisplayMode": "0",
+              "AnnotationText": "",
+              "DefaultAnnotationText": ""
+            },
+            "Configuration": {
+              "Style": {
+                "@Margin": "25",
+                "@UseTheme": "True",
+                "@FillColor": "rgba(255,255,255,.9)",
+                "@TextColor": "#314c4a",
+                "@BorderColor": "#DCE3F0",
+                "@Transparency": "25"
+              },
+              "Folded": {
+                "@value": "False"
+              },
+              "Caption": "2. Filter",
+              "Disabled": {
+                "@value": "False"
+              }
+            }
+          },
+          "GuiSettings": {
+            "@Plugin": "AlteryxGuiToolkit.ToolContainer.ToolContainer",
+            "Position": {
+              "@x": "457.29086100067684",
+              "@y": "7.768013502368902",
+              "@width": "50",
+              "@height": "145"
+            }
+          }
+        },
+        {
+          "@ToolID": "16",
+          "ChildNodes": {
+            "Node": [
+              {
+                "@ToolID": "10",
+                "Properties": {
+                  "MetaInfo": {
+                    "RecordInfo": {
+                      "Field": []
+                    },
+                    "@connection": "Output"
+                  },
+                  "Annotation": {
+                    "Left": {
+                      "@value": "False"
+                    },
+                    "Name": "",
+                    "@DisplayMode": "0",
+                    "AnnotationText": "",
+                    "DefaultAnnotationText": ""
+                  },
+                  "Configuration": {
+                    "SortInfo": {
+                      "@locale": "1033"
+                    },
+                    "SummarizeFields": {
+                      "SummarizeField": [
+                        {
+                          "__id": "9c94ba40-0e19-11f1-91fe-f5c3186dd17a",
+                          "@field": "GEO",
+                          "@action": "GroupBy",
+                          "@rename": "Province"
+                        },
+                        {
+                          "__id": "ad625530-0e19-11f1-91fe-f5c3186dd17a",
+                          "@field": "YEAR",
+                          "@action": "GroupBy",
+                          "@rename": "YEAR"
+                        },
+                        {
+                          "__id": "e55091f0-0e19-11f1-91fe-f5c3186dd17a",
+                          "@field": "VALUE_NUM",
+                          "@action": "Sum",
+                          "@rename": "Annual_Total"
+                        },
+                        {
+                          "__id": "fb03af50-0e19-11f1-91fe-f5c3186dd17a",
+                          "@field": "VALUE_NUM",
+                          "@action": "Avg",
+                          "@rename": "Monthly_Average"
+                        },
+                        {
+                          "__id": "0552ff60-0e1a-11f1-91fe-f5c3186dd17a",
+                          "@field": "VALUE_NUM",
+                          "@action": "Count",
+                          "@rename": "Months_Reported"
+                        }
+                      ]
+                    }
+                  }
+                },
+                "GuiSettings": {
+                  "@Plugin": "AlteryxSpatialPluginsGui.Summarize.Summarize",
+                  "Position": {
+                    "@x": "1020",
+                    "@y": "80"
+                  }
+                },
+                "EngineSettings": {
+                  "@EngineDll": "AlteryxSpatialPluginsEngine.dll",
+                  "@EngineDllEntryPoint": "AlteryxSummarize"
+                }
+              },
+              {
+                "@ToolID": "11",
+                "Properties": {
+                  "MetaInfo": {
+                    "RecordInfo": {
+                      "Field": []
+                    },
+                    "@connection": "Output"
+                  },
+                  "Annotation": {
+                    "Left": {
+                      "@value": "False"
+                    },
+                    "Name": "",
+                    "@DisplayMode": "0",
+                    "AnnotationText": "",
+                    "DefaultAnnotationText": "YEAR - Descending\nProvince - Ascending"
+                  },
+                  "Configuration": {
+                    "SortInfo": {
+                      "Field": [
+                        {
+                          "@field": "YEAR",
+                          "@order": "Descending"
+                        },
+                        {
+                          "@field": "Province",
+                          "@order": "Ascending"
+                        }
+                      ],
+                      "@locale": "1033"
+                    }
+                  }
+                },
+                "GuiSettings": {
+                  "@Plugin": "AlteryxBasePluginsGui.Sort.Sort",
+                  "Position": {
+                    "@x": "1120",
+                    "@y": "80"
+                  }
+                },
+                "EngineSettings": {
+                  "@EngineDll": "AlteryxBasePluginsEngine.dll",
+                  "@EngineDllEntryPoint": "AlteryxSort"
+                }
+              },
+              {
+                "@ToolID": "12",
+                "Properties": {
+                  "Annotation": {
+                    "Left": {
+                      "@value": "False"
+                    },
+                    "Name": "",
+                    "@DisplayMode": "0",
+                    "AnnotationText": "",
+                    "DefaultAnnotationText": ""
+                  },
+                  "Configuration": {
+                    "Path": "tfs://td-alteryx-trial-2rc3/149120/RetailTrade_Output.csv",
+                    "Delim": ",",
+                    "Action": "create",
+                    "Format": "csv",
+                    "Header": true,
+                    "__page": "LIST_CONNECTIONS",
+                    "FileName": "RetailTrade_Output",
+                    "DatasetId": "611532",
+                    "HasQuotes": true,
+                    "Operation": "create",
+                    "SheetName": "Sheet1",
+                    "TableName": "",
+                    "TargetType": "",
+                    "VendorName": "",
+                    "__isLoaded": true,
+                    "TableSchema": "",
+                    "ColsToUpdate": null,
+                    "ConnectionId": "-1",
+                    "InsertChecked": null,
+                    "MergeJoinKeys": null,
+                    "PartitionName": "suffixToFileName",
+                    "PartitionType": "noPartition",
+                    "ConnectionName": "",
+                    "OutputObjectId": null,
+                    "OutputSettings": null,
+                    "__previousPage": "LIST_CONNECTIONS",
+                    "LastBrowsedPath": "",
+                    "TableSchemaList": null,
+                    "OnEveryRunAction": "",
+                    "SelectedProtocol": "tfs",
+                    "DatasetOriginator": true,
+                    "IncludeMismatches": false,
+                    "MatchedRowsAction": null,
+                    "FileWriterSettingsId": "",
+                    "PartitionUsingColumn": "",
+                    "PublicationSettingsId": "",
+                    "ConversionOutputSettings": {
+                      "action": "create",
+                      "subAction": "create"
+                    },
+                    "ColumnOutputConfiguration": null,
+                    "DeleteUnmatchedRowsInTarget": null,
+                    "SelectedColumnInclusionInPartition": true
+                  }
+                },
+                "GuiSettings": {
+                  "@Plugin": "AlteryxBasePluginsGui.UniversalOutput.UniversalOutput",
+                  "Position": {
+                    "@x": "1210",
+                    "@y": "80"
+                  }
+                },
+                "EngineSettings": {
+                  "@EngineDll": "UniversalOutputTool.dll",
+                  "@EngineDllEntryPoint": "UniversalOutputTool"
+                }
+              }
+            ]
+          },
+          "Properties": {
+            "Annotation": {
+              "Left": {
+                "@value": "False"
+              },
+              "Name": "",
+              "@DisplayMode": "0",
+              "AnnotationText": "",
+              "DefaultAnnotationText": ""
+            },
+            "Configuration": {
+              "Style": {
+                "@Margin": "25",
+                "@UseTheme": "True",
+                "@FillColor": "rgba(255,255,255,.9)",
+                "@TextColor": "#314c4a",
+                "@BorderColor": "#DCE3F0",
+                "@Transparency": "25"
+              },
+              "Folded": {
+                "@value": "False"
+              },
+              "Caption": "4. Aggregate & Output",
+              "Disabled": {
+                "@value": "False"
+              }
+            }
+          },
+          "GuiSettings": {
+            "@Plugin": "AlteryxGuiToolkit.ToolContainer.ToolContainer",
+            "Position": {
+              "@x": "967.2908610006768",
+              "@y": "7.768013502368902",
+              "@width": "50",
+              "@height": "145"
+            }
+          }
+        },
+        {
+          "@ToolID": "15",
+          "ChildNodes": {
+            "Node": [
+              {
+                "@ToolID": "8",
+                "Properties": {
+                  "MetaInfo": [
+                    {
+                      "RecordInfo": {
+                        "Field": []
+                      },
+                      "@connection": "True"
+                    },
+                    {
+                      "RecordInfo": {
+                        "Field": []
+                      },
+                      "@connection": "False"
+                    }
+                  ],
+                  "Annotation": {
+                    "Left": {
+                      "@value": "False"
+                    },
+                    "Name": "",
+                    "@DisplayMode": "0",
+                    "AnnotationText": "Keep Only Unadjusted Data",
+                    "DefaultAnnotationText": "[Adjustments] = \"Unadjusted\""
+                  },
+                  "Configuration": {
+                    "Mode": "Custom",
+                    "Simple": {
+                      "Field": "Adjustments",
+                      "Operands": {
+                        "Operand": ""
+                      },
+                      "Operator": "=",
+                      "FieldType": "V_WString"
+                    },
+                    "Expression": "[Adjustments] = \"Unadjusted\""
+                  }
+                },
+                "GuiSettings": {
+                  "@Plugin": "AlteryxBasePluginsGui.Filter.Filter",
+                  "Position": {
+                    "@x": "770",
+                    "@y": "90"
+                  }
+                },
+                "EngineSettings": {
+                  "@EngineDll": "AlteryxBasePluginsEngine.dll",
+                  "@EngineDllEntryPoint": "AlteryxFilter"
+                }
+              },
+              {
+                "@ToolID": "9",
+                "Properties": {
+                  "MetaInfo": {
+                    "RecordInfo": {
+                      "Field": []
+                    },
+                    "@connection": "Output"
+                  },
+                  "Annotation": {
+                    "Left": {
+                      "@value": "False"
+                    },
+                    "Name": "",
+                    "@DisplayMode": "0",
+                    "AnnotationText": "Extract Year & Month from REF_DATE",
+                    "DefaultAnnotationText": "YEAR = ToNumber(Left([REF_DATE], 4))\nMONTH = ToNumber(Substring([REF_DATE], 5, 2..."
+                  },
+                  "Configuration": {
+                    "FormulaFields": {
+                      "FormulaField": [
+                        {
+                          "@size": "8",
+                          "@type": "Int64",
+                          "@field": "YEAR",
+                          "@value": "",
+                          "@enabled": "True",
+                          "@expanded": "True",
+                          "@expression": "ToNumber(Left([REF_DATE], 4))"
+                        },
+                        {
+                          "@size": "8",
+                          "@type": "Int64",
+                          "@field": "MONTH",
+                          "@value": "",
+                          "@enabled": "True",
+                          "@expanded": "True",
+                          "@expression": "ToNumber(Substring([REF_DATE], 5, 2))"
+                        },
+                        {
+                          "@size": "8",
+                          "@type": "Double",
+                          "@field": "VALUE_NUM",
+                          "@value": "",
+                          "@enabled": "True",
+                          "@expanded": "True",
+                          "@expression": "ToNumber([VALUE])"
+                        }
+                      ]
+                    }
+                  }
+                },
+                "GuiSettings": {
+                  "@Plugin": "AlteryxBasePluginsGui.Formula.Formula",
+                  "Position": {
+                    "@x": "870",
+                    "@y": "80"
+                  }
+                },
+                "EngineSettings": {
+                  "@EngineDll": "AlteryxBasePluginsEngine.dll",
+                  "@EngineDllEntryPoint": "AlteryxFormula"
+                }
+              }
+            ]
+          },
+          "Properties": {
+            "Annotation": {
+              "Left": {
+                "@value": "False"
+              },
+              "Name": "",
+              "@DisplayMode": "0",
+              "AnnotationText": "",
+              "DefaultAnnotationText": ""
+            },
+            "Configuration": {
+              "Style": {
+                "@Margin": "25",
+                "@UseTheme": "True",
+                "@FillColor": "rgba(255,255,255,.9)",
+                "@TextColor": "#314c4a",
+                "@BorderColor": "#DCE3F0",
+                "@Transparency": "25"
+              },
+              "Folded": {
+                "@value": "False"
+              },
+              "Caption": "3. Transform",
+              "Disabled": {
+                "@value": "False"
+              }
+            }
+          },
+          "GuiSettings": {
+            "@Plugin": "AlteryxGuiToolkit.ToolContainer.ToolContainer",
+            "Position": {
+              "@x": "717.2908610006768",
+              "@y": "-12.231986497631098",
+              "@width": "50",
+              "@height": "145"
+            }
+          }
+        }
+      ]
+    },
+    "@yxmdVer": "2021.4",
+    "Properties": {
+      "Events": {
+        "Enabled": {
+          "@value": "True"
+        }
+      },
+      "Memory": {
+        "@default": "True"
+      },
+      "MetaInfo": {
+        "Name": "",
+        "Author": "",
+        "Company": "",
+        "Example": {
+          "File": "",
+          "Description": ""
+        },
+        "ToolInDb": {
+          "@value": "False"
+        },
+        "Copyright": "",
+        "Telemetry": {
+          "OriginWorkflowId": {
+            "@value": ""
+          },
+          "PreviousWorkflowId": {
+            "@value": ""
+          }
+        },
+        "SearchTags": "",
+        "WorkflowId": {
+          "@value": ""
+        },
+        "Description": "",
+        "ToolVersion": "",
+        "CategoryName": "",
+        "RootToolName": "",
+        "NameIsFileName": {
+          "@value": "True"
+        },
+        "DescriptionLink": {
+          "@actual": "",
+          "@displayed": ""
+        }
+      },
+      "DefaultTZ": {
+        "@value": "Etc/UTC"
+      },
+      "RunWithE2": {
+        "@value": "True"
+      },
+      "TempFiles": {
+        "@default": "True"
+      },
+      "ZoomLevel": {
+        "@value": "0"
+      },
+      "Annotation": {
+        "@on": "True",
+        "@includeToolName": "False"
+      },
+      "LayoutType": "Horizontal",
+      "WorkflowMode": {
+        "@value": "standard"
+      },
+      "CancelOnError": {
+        "@value": "False"
+      },
+      "DisableBrowse": {
+        "@value": "False"
+      },
+      "ConvErrorLimit": {
+        "@value": "10"
+      },
+      "DisableAllOutput": {
+        "@value": "False"
+      },
+      "GlobalRecordLimit": {
+        "@value": "0"
+      },
+      "ConvErrorLimit_Stop": {
+        "@value": "False"
+      },
+      "ShowAllMacroMessages": {
+        "@value": "False"
+      },
+      "CloudDisableAutorename": {
+        "@value": "True"
+      },
+      "ShowConnectionStatusIsOn": {
+        "@value": "True"
+      },
+      "EnablePerformanceProfiling": {
+        "@value": "False"
+      },
+      "ShowConnectionStatusOnlyWhenRunning": {
+        "@value": "True"
+      }
+    },
+    "Connections": {
+      "Connection": [
+        {
+          "@name": "",
+          "Origin": {
+            "@ToolID": "1",
+            "@Connection": "Output"
+          },
+          "Destination": {
+            "@ToolID": "2",
+            "@Connection": "Input"
+          }
+        },
+        {
+          "@name": "",
+          "Origin": {
+            "@ToolID": "2",
+            "@Connection": "Output"
+          },
+          "Destination": {
+            "@ToolID": "5",
+            "@Connection": "Input"
+          }
+        },
+        {
+          "@name": "",
+          "Origin": {
+            "@ToolID": "5",
+            "@Connection": "True"
+          },
+          "Destination": {
+            "@ToolID": "6",
+            "@Connection": "Input"
+          }
+        },
+        {
+          "@name": "",
+          "Origin": {
+            "@ToolID": "6",
+            "@Connection": "True"
+          },
+          "Destination": {
+            "@ToolID": "7",
+            "@Connection": "Input"
+          }
+        },
+        {
+          "@name": "",
+          "Origin": {
+            "@ToolID": "7",
+            "@Connection": "True"
+          },
+          "Destination": {
+            "@ToolID": "8",
+            "@Connection": "Input"
+          }
+        },
+        {
+          "@name": "",
+          "Origin": {
+            "@ToolID": "8",
+            "@Connection": "True"
+          },
+          "Destination": {
+            "@ToolID": "9",
+            "@Connection": "Input"
+          }
+        },
+        {
+          "@name": "",
+          "Origin": {
+            "@ToolID": "9",
+            "@Connection": "Output"
+          },
+          "Destination": {
+            "@ToolID": "10",
+            "@Connection": "Input"
+          }
+        },
+        {
+          "@name": "",
+          "Origin": {
+            "@ToolID": "10",
+            "@Connection": "Output"
+          },
+          "Destination": {
+            "@ToolID": "11",
+            "@Connection": "Input"
+          }
+        },
+        {
+          "@name": "",
+          "Origin": {
+            "@ToolID": "11",
+            "@Connection": "Output"
+          },
+          "Destination": {
+            "@ToolID": "12",
+            "@Connection": "Input"
+          }
+        }
+      ]
+    }
+  },
+  "contentChecksum": "247e5b77209d4195f53f3e11bb5fc0b085205086a93571e2e7d17f25d9e65c5c"
+}
